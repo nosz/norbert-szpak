@@ -3,8 +3,8 @@
 (function () {
   // Adresse der Google-Apps-Script-Web-App (Anmeldungen in die Google-Tabelle).
   // Die echte Adresse nie in Chats, Tickets oder Dokumenten weitergeben, sondern aus Bitwarden erst beim Veröffentlichen eintragen.
-  // Lokale Fassung 3.0.0 (08.01.2027): Platzhalter, damit beim Testen nichts gesendet wird. Vor dem Veröffentlichen eintragen.
-  var ENDPOINT = "<ENDPOINT_APPS_SCRIPT>";
+  // Fassung zum Hochladen: Adresse am 30.11.2026 aus der veröffentlichten Datei vom 27.11. übernommen.
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbxyCMPTCdZfcbNCwROAlrJLxvFeg2PTG1k7LI9JKx1uVnYMwFD0DG5TMrxaobu5mKdS/exec";
   if (ENDPOINT.charAt(0) === "<") ENDPOINT = "";
   // Version des Einwilligungstexts im Formular (wird in der Tabelle mitgespeichert); bei Textänderung hochzählen
   var CONSENT_VERSION = "infoabend-1";
