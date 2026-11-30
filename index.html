@@ -75,6 +75,18 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .ev-t { font-size: clamp(.74rem, 3.2vw, .86rem); }
 .ev-d { font-size: .8rem; font-weight: 600; opacity: .95; }
 .ev-hz { font-size: .8em; }
+/* Version 23: Veranstaltungs-Knopf groß als Hauptelement der Karte */
+#event { border-radius: 1.4rem; padding: 1.1rem 1.2rem; align-items: flex-start; box-shadow: 0 12px 34px rgba(29,123,216,.55); }
+#event .ico { width: 2.2rem; height: 2.2rem; margin: .15rem .9rem 0 0; }
+#event .ev-tx { gap: .2rem; line-height: 1.3; }
+#event .ev-k { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #ffd75e; }
+#event .ev-t { font-size: clamp(1.2rem, 5.6vw, 1.45rem); line-height: 1.2; }
+#event .ev-s { font-size: clamp(.9rem, 3.9vw, 1rem); font-weight: 600; }
+#event .ev-d { font-size: clamp(.84rem, 3.6vw, .95rem); }
+#event .ev-cta { align-self: stretch; display: flex; align-items: center; justify-content: center; gap: .55rem; margin-top: .55rem; padding: .45rem .5rem .45rem 1rem; border-radius: 999px; background: linear-gradient(180deg, #ffe48a, #ffc93d); color: #1a1300; font-size: .95rem; font-weight: 800; white-space: nowrap; box-shadow: 0 4px 14px rgba(255,201,61,.45), inset 0 1px 0 rgba(255,255,255,.6); }
+#event .ev-pfeil { display: inline-flex; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #1a1300; color: #ffd75e; font-size: 1rem; line-height: 1; transition: transform .2s ease; }
+#event:hover .ev-pfeil { transform: translateX(3px); }
+#event .ev-tx { flex: 1 1 auto; }
 .ico { width: 1.2em; height: 1.2em; flex: none; margin-right: .5rem; }
 .solid { background: var(--amber); color: #fff; padding: .4rem .8rem; }
 .ghost { background: rgba(255,255,255,.06); color: var(--sand); border-color: var(--sea); padding: .4rem .8rem; }
@@ -89,6 +101,16 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
   .lines { font-size: .85rem; line-height: 1.35; }
   .btn { min-height: 2.1rem; padding-top: .3rem; padding-bottom: .3rem; }
   #note { font-size: .75rem; top: calc(100% + .3rem); }
+  /* Version 23: großer Veranstaltungs-Knopf in niedrigen Fenstern kompakter */
+  #event { padding: .6rem .9rem; }
+  #event .ico { width: 1.6rem; height: 1.6rem; margin-right: .6rem; }
+  #event .ev-s, #event .ev-k { display: none; }
+  #event .ev-t { font-size: 1.1rem; }
+  #event .ev-cta { margin-top: .3rem; padding: .25rem .35rem .25rem .8rem; font-size: .85rem; }
+  #event .ev-pfeil { width: 1.4rem; height: 1.4rem; font-size: .85rem; }
+}
+@media (max-height: 700px) and (min-height: 621px) {
+  #event .ev-s { display: none; }
 }
 </style>
 </head>
@@ -96,9 +118,7 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 <h1>Norbert Szpak</h1>
 <canvas id="c" aria-hidden="true"></canvas>
 <address id="card">
-  <div class="lines"><span class="street">Talheimer Str. 8</span><span class="city">74081 Heilbronn</span></div>
-  <a id="app" class="btn main" href="https://nosz.github.io/herzintelligenz/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>Herzintelligenz entdecken</a>
-  <a id="event" class="btn event" href="info_veranstaltung_08012027.html" aria-label="Infoabend: Traumpartner und KI-Konnektoren, Freitag, 08.01.2027, Heilbronn-Horkheim"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5.5 4.5h13a2.5 2.5 0 0 1 2.5 2.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19V7a2.5 2.5 0 0 1 2.5-2.5zM3 10h18M8 2.5v4M16 2.5v4"/></svg><span class="ev-tx"><span class="ev-t">Herz <span class="ev-hz" aria-hidden="true">&#10084;&#65039;</span> und KI verbinden</span><span class="ev-d">Freitag, 08.01.2027, Heilbronn-Horkheim</span></span></a>
+  <a id="event" class="btn event" href="info_veranstaltung_08012027.html" aria-label="Infoabend Herz und KI verbinden: Traumpartner finden und KI mit Konnektoren, Freitag, 08.01.2027, 20.00 Uhr, Heilbronn-Horkheim. Jetzt informieren und anmelden"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5.5 4.5h13a2.5 2.5 0 0 1 2.5 2.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19V7a2.5 2.5 0 0 1 2.5-2.5zM3 10h18M8 2.5v4M16 2.5v4"/></svg><span class="ev-tx"><span class="ev-k">Nächster Infoabend</span><span class="ev-t">Herz <span class="ev-hz" aria-hidden="true">&#10084;&#65039;</span> und KI verbinden</span><span class="ev-s">Traumpartner finden · KI mit Konnektoren</span><span class="ev-d">Fr, 08.01.2027, 20.00 Uhr · Heilbronn-Horkheim</span><span class="ev-cta"><span>Infos &amp; Anmeldung</span><span class="ev-pfeil" aria-hidden="true">&rarr;</span></span></span></a>
   <!-- KI-Training-Button vorübergehend ausgeblendet
   <a id="ki" class="btn main" href="ki-training.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2v2H7a2 2 0 0 0-2 2v2H3v2h2v4H3v2h2v2a2 2 0 0 0 2 2h2v2h2v-2h2v2h2v-2h2a2 2 0 0 0 2-2v-2h2v-2h-2v-4h2V8h-2V6a2 2 0 0 0-2-2h-2V2h-2v2h-2V2H9zM7 6h10v12H7V6zm3 3v6h4V9h-4z"/></svg>KI-Training für Firmen</a>
   -->
@@ -109,7 +129,7 @@ h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 </address>
 
 <script>
-const APP_VERSION = 22;
+const APP_VERSION = 24;
 
 (function () {
   const cv = document.getElementById('c');
@@ -582,7 +602,8 @@ const APP_VERSION = 22;
   guard(mail, ADDR,
     'Mail-App hier nicht erreichbar. Adresse kopiert, bitte in die Mail-App einfügen.',
     'Mail-App hier nicht erreichbar. Adresse: ' + ADDR);
-  guard(appLink, APP_URL,
+  // Version 23: Knopf "Herzintelligenz entdecken" entfernt; nur verbinden, falls er wieder eingebaut wird
+  if (appLink) guard(appLink, APP_URL,
     'Link hier nicht erreichbar. Er ist kopiert, bitte im Browser einfügen.',
     'Link hier nicht erreichbar: ' + APP_URL);
 
