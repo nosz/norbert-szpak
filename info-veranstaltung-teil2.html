@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="app-version" content="2.16.0">
+<meta name="app-version" content="2.17.0">
 <meta name="theme-color" content="#0f1e3d">
 <meta name="description" content="Teil 2 des Infoabends am 27.11.2026: Prompt, Skill, MCP, Agent und Loop einfach erklärt, eigene KI-Agenten erstellen, als Praxisbeispiel eine professionelle Webseite bauen und mit GitHub online stellen. Gezeigt mit Claude, übertragbar auf Codex und andere KI-Werkzeuge.">
 <title>Teil 2: KI-Agenten und eigene Webseite – Infoabend 27.11.2026</title>
@@ -26,13 +26,13 @@
 <meta name="twitter:description" content="Teil 2 des Infoabends, Freitag 27.11.2026: KI-Agenten erstellen, eine professionelle Webseite bauen und mit GitHub online stellen.">
 <meta name="twitter:image" content="https://nosz.github.io/norbert-szpak/js_img_css/info-vorschau-teil2.jpg?v=4">
 
-<link rel="stylesheet" href="js_img_css/bootstrap.min.css?v=2.16.0">
-<link rel="stylesheet" href="js_img_css/bootstrap-icons.min.css?v=2.16.0">
-<link rel="stylesheet" href="js_img_css/custom.css?v=2.16.0">
-<link rel="stylesheet" href="js_img_css/info-veranstaltung.css?v=2.16.0">
-<link rel="stylesheet" href="js_img_css/info-seite.css?v=2.16.0">
-<link rel="stylesheet" href="js_img_css/inhalte.css?v=2.16.0">
-<style>/* 2.16.0: Hinweis auf den Infoabend 08.01.2027 */ .kt-neu-termin{display:flex;align-items:center;gap:20px;margin:24px 0 0;padding:22px 26px;border:2px solid var(--kt-gold-dunkel,#c99700);border-radius:18px;background:linear-gradient(135deg,#fffaf0 0%,#fff 70%);box-shadow:0 4px 16px rgba(15,30,61,.12)} .kt-neu-termin>.bi{flex:none;font-size:2.5rem;color:#e0245e} .kt-neu-termin>div{flex:1 1 auto;min-width:0} .kt-neu-termin-label{margin:0 0 2px;font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8a6a00} .kt-neu-termin-titel{margin:0 0 6px;font-size:1.375rem;font-weight:800;line-height:1.3;color:var(--kt-navy,#0f1e3d)} .kt-neu-termin-text{margin:0;color:var(--kt-grau,#4a5468)} .kt-neu-termin .kt-btn{flex:none} @media (max-width:767.98px){.kt-neu-termin{flex-direction:column;align-items:flex-start;padding:20px 18px}.kt-neu-termin>.bi{font-size:2rem}}</style>
+<link rel="stylesheet" href="js_img_css/bootstrap.min.css?v=2.17.0">
+<link rel="stylesheet" href="js_img_css/bootstrap-icons.min.css?v=2.17.0">
+<link rel="stylesheet" href="js_img_css/custom.css?v=2.17.0">
+<link rel="stylesheet" href="js_img_css/info-veranstaltung.css?v=2.17.0">
+<link rel="stylesheet" href="js_img_css/info-seite.css?v=2.17.0">
+<link rel="stylesheet" href="js_img_css/inhalte.css?v=2.17.0">
+<style>/* 2.17.0: Hinweis auf den Infoabend 08.01.2027 */ .kt-neu-termin{display:flex;align-items:center;gap:20px;margin:24px 0 0;padding:22px 26px;border:2px solid var(--kt-gold-dunkel,#c99700);border-radius:18px;background:linear-gradient(135deg,#fffaf0 0%,#fff 70%);box-shadow:0 4px 16px rgba(15,30,61,.12)} .kt-neu-termin>.bi{flex:none;font-size:2.5rem;color:#e0245e} .kt-neu-termin>div{flex:1 1 auto;min-width:0} .kt-neu-termin-label{margin:0 0 2px;font-size:.8125rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8a6a00} .kt-neu-termin-titel{margin:0 0 6px;font-size:1.375rem;font-weight:800;line-height:1.3;color:var(--kt-navy,#0f1e3d)} .kt-neu-termin-text{margin:0;color:var(--kt-grau,#4a5468)} .kt-neu-termin .kt-btn{flex:none} @media (max-width:767.98px){.kt-neu-termin{flex-direction:column;align-items:flex-start;padding:20px 18px}.kt-neu-termin>.bi{font-size:2rem}}</style>
 </head>
 <body>
 <a class="kt-skip" href="#inhalt">Zum Inhalt springen</a>
@@ -47,7 +47,7 @@
         <a href="info-veranstaltung-teil2.html" aria-current="page">Teil 2: KI-Agenten und Webseite</a>
         <a href="#unterlagen" data-unterlagen-oeffnen>Teilnehmer-Unterlagen</a>
         <a href="#zertifikate">Bescheinigungen</a>
-        <a href="info-veranstaltung.html#anmeldung-bereich">Jetzt anmelden</a>
+        <a href="info-veranstaltung.html#anmeldung-bereich">Anmeldung geschlossen</a>
         </div>
       </details>
       <a href="info-veranstaltung.html">Teil 1</a>
@@ -55,7 +55,7 @@
       <a href="#unterlagen" data-unterlagen-oeffnen>Unterlagen</a>
       <a href="#zertifikate">Bescheinigungen</a>
       <button class="kt-nav-share" type="button" data-teilen aria-label="Seite teilen"><i class="bi bi-share" aria-hidden="true"></i><span>Teilen</span></button>
-      <a class="kt-nav-cta" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Jetzt anmelden</span></a>
+      <a class="kt-nav-cta" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-calendar-x" aria-hidden="true"></i><span>Anmeldung geschlossen</span></a>
     </nav>
   </div>
 </header>
@@ -88,9 +88,9 @@
       </ul>
       <p class="kt-knapp"><i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i><span>Die Unterlagen gibt es nur für Teilnehmer. Das Passwort erhältst du am Abend.</span></p>
       <div class="kt-hero-cta">
-        <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Jetzt Platz sichern</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
+        <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-calendar-x" aria-hidden="true"></i><span>Anmeldung geschlossen</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
         <a class="kt-btn kt-btn-unterlagen" href="#unterlagen" data-unterlagen-oeffnen><i class="bi bi-file-earmark-lock2" aria-hidden="true"></i><span>Teilnehmer-Unterlagen</span></a>
-        <ul class="kt-cta-mikro" aria-label="Kurz und einfach">
+        <ul class="kt-cta-mikro" aria-label="Kurz und einfach" hidden>
           <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Keine Programmier- oder IT-Kenntnisse erforderlich</span></li>
           <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Anmeldung in einer Minute</span></li>
           <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Digitale Unterlagen inklusive</span></li>
@@ -114,7 +114,7 @@
       <p class="kt-ohne-titel">Es sind keine Programmier- oder IT-Kenntnisse erforderlich.</p>
       <p class="kt-ohne-text">Alles wird in einfachen Worten erklärt und live an Beispielen gezeigt. Die einzigen Voraussetzungen sind Offenheit und eine gewisse Neugier für neue Techniken. Alle Teilnehmer erhalten außerdem digitale Unterlagen zum Mitnehmen.</p>
     </div>
-    <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><span>Jetzt anmelden</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><span>Anmeldung geschlossen</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
   </aside>
   <section id="werkzeuge" aria-labelledby="h-werkzeuge">
     <p class="kt-eyebrow">Gezeigt mit Claude, gültig für alle</p>
@@ -252,9 +252,9 @@
           <p class="kt-pw-status" id="pw-status" role="status" aria-live="polite"></p>
           <div class="kt-pw-downloads" id="pw-downloads"></div>
         </form>
-        <p class="kt-pw-anmelden"><i class="bi bi-ticket-perforated" aria-hidden="true"></i> Noch kein Passwort? <a href="info-veranstaltung.html#anmeldung-bereich">Melde dich jetzt an</a> und sei am 27.11.2026 dabei.</p>
+        <p class="kt-pw-anmelden"><i class="bi bi-ticket-perforated" aria-hidden="true"></i> Noch kein Passwort? Die Anmeldung für den 27.11.2026 ist geschlossen. <a href="info_veranstaltung_08012027.html">Sei beim nächsten Infoabend am 08.01.2027 dabei</a>.</p>
       </div>
-      <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Platz sichern und Passwort erhalten</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
+      <a class="kt-btn kt-btn-anmelden" href="info_veranstaltung_08012027.html"><i class="bi bi-calendar-heart" aria-hidden="true"></i><span>Zum nächsten Infoabend am 08.01.2027</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
     </div>
   </section>
 
@@ -270,10 +270,10 @@
   </section>
 
   <section class="kt-cta-band" id="anmeldung-bereich" aria-labelledby="h-band">
-    <h2 id="h-band">Sei dabei, wenn aus Ideen Agenten werden. <em>Sichere dir deinen Platz.</em></h2>
-    <p>Freitag, 27.11.2026, 20.00 Uhr im Wirtshaus zum Reiterhof in Heilbronn-Horkheim. Teil 1: Herzintelligenz. Teil 2: KI-Agenten und eigene Webseite. Danach Business Netzwerk-Treffen mit Austausch. Die Plätze werden langsam knapp.</p>
-    <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Jetzt Platz sichern</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
-    <ul class="kt-cta-mikro" aria-label="Kurz und einfach">
+    <h2 id="h-band">Die Anmeldung für den 27.11.2026 ist geschlossen. <em>Sei beim nächsten Infoabend dabei.</em></h2>
+    <p>Der Infoabend am Freitag, 27.11.2026, hat bereits stattgefunden. Nächster Termin: Freitag, 08.01.2027, 20.00 Uhr im Wirtshaus zum Reiterhof in Heilbronn-Horkheim.</p>
+    <a class="kt-btn kt-btn-anmelden" href="info_veranstaltung_08012027.html"><i class="bi bi-calendar-heart" aria-hidden="true"></i><span>Zum nächsten Infoabend</span><i class="bi bi-arrow-right kt-pfeil" aria-hidden="true"></i></a>
+    <ul class="kt-cta-mikro" aria-label="Kurz und einfach" hidden>
       <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Anmeldung in einer Minute</span></li>
       <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Unterlagen inklusive</span></li>
       <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i><span>Keine Programmier- oder IT-Kenntnisse erforderlich</span></li>
@@ -319,16 +319,16 @@
   <div class="kt-wrap">
     <span>&copy; 2026 Norbert Szpak</span>
     <span class="kt-footer-links"><a href="info-veranstaltung.html">Teil 1</a><a href="info-veranstaltung.html#anmeldung-bereich">Anmeldung</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
-    <span>Version <span data-app-version>2.16.0</span></span>
+    <span>Version <span data-app-version>2.17.0</span></span>
   </div>
 </footer>
-<div class="kt-sticky" id="sticky-anmelden">
+<div class="kt-sticky" id="sticky-anmelden" hidden>
   <p class="kt-sticky-text"><strong>Fr, 27.11.2026, 20.00 Uhr</strong>Plätze werden knapp</p>
   <a class="kt-btn kt-btn-anmelden" href="info-veranstaltung.html#anmeldung-bereich"><span>Jetzt anmelden</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
 </div>
 <div class="kt-toast" id="teilen-toast" role="status" aria-live="polite"></div>
-<script src="js_img_css/info-teilen.js?v=2.16.0"></script>
-<script src="js_img_css/info-seite.js?v=2.16.0"></script>
-<script src="js_img_css/inhalte.js?v=2.16.0"></script>
+<script src="js_img_css/info-teilen.js?v=2.17.0"></script>
+<script src="js_img_css/info-seite.js?v=2.17.0"></script>
+<script src="js_img_css/inhalte.js?v=2.17.0"></script>
 </body>
 </html>
