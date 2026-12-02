@@ -27,6 +27,28 @@
   var knopf = document.getElementById("senden");
   if (!form || !status) return;
 
+  // Anmeldeschluss (seit 2.17.0): Beginn des Abends. Danach ist das Formular automatisch gesperrt.
+  // Der Zeitpunkt steht am Bereich #anmeldung-bereich (data-anmeldeschluss); für künftige Termine nur dort ändern.
+  var bereich = document.getElementById("anmeldung-bereich");
+  var SCHLUSS = new Date((bereich && bereich.getAttribute("data-anmeldeschluss")) || "2026-11-27T20:00:00+01:00").getTime();
+  function istGeschlossen() { return !(Date.now() < SCHLUSS); } // ungültiges Datum zählt als geschlossen
+  function schliesseAnmeldung() {
+    document.documentElement.classList.add("kt-anmeldung-zu");
+    Array.prototype.forEach.call(form.elements, function (el) { el.disabled = true; });
+    form.hidden = true;
+    var zu = document.getElementById("anmeldung-zu");
+    if (zu) zu.hidden = false;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-nur-offen]"), function (el) { el.hidden = true; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-anmelde-text]"), function (el) {
+      (el.querySelector("span") || el).textContent = "Anmeldung geschlossen";
+    });
+  }
+  if (istGeschlossen()) {
+    schliesseAnmeldung();
+    form.addEventListener("submit", function (e) { e.preventDefault(); }); // nie senden, auch nicht nativ
+    return;
+  }
+
   function wert(id) { return (form.elements[id].value || "").replace(/[\r\n]+/g, " ").trim(); }
   function melde(text, klasse) { status.textContent = text; status.className = "kt-status " + (klasse || ""); }
 
@@ -79,6 +101,8 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (sendet) return;
+    // Seite war vor dem Anmeldeschluss geöffnet: jetzt nicht mehr senden
+    if (istGeschlossen()) { schliesseAnmeldung(); return; }
 
     // Honigtopf: Bots füllen das versteckte Feld; still verwerfen, nichts senden
     if (form.elements.website_check.value) { zeigeErfolg("", false); form.reset(); return; }
