@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="app-version" content="3.6.0">
+<meta name="app-version" content="3.6.1">
 <meta name="theme-color" content="#0f1e3d">
 <meta name="description" content="Teil 2 des Infoabends am 08.01.2027: Prompt, Skill, MCP, Agent und Loop einfach erklärt, eigene KI-Agenten erstellen und als Praxisbeispiel einen Konnektor anbinden, damit andere Systeme in die KI eingebunden werden. Gezeigt mit Claude, übertragbar auf Codex und andere KI-Werkzeuge.">
 <title>Teil 2: KI-Agenten und Konnektoren – Infoabend 08.01.2027</title>
@@ -16,7 +16,7 @@
 <meta property="og:title" content="Vom Prompt zum eigenen KI-Agenten. Und andere Systeme mit Konnektoren einbinden.">
 <meta property="og:description" content="Teil 2 des Infoabends, Freitag 08.01.2027, Heilbronn-Horkheim: KI-Agenten erstellen und als Praxisbeispiel einen Konnektor anbinden. Teilnehmer erhalten digitale Unterlagen.">
 <meta property="og:url" content="https://nosz.github.io/norbert-szpak/info_veranstaltung_08012027_teil2.html">
-<meta property="og:image" content="https://nosz.github.io/norbert-szpak/js_img_css/info-vorschau-08012027-teil2.jpg?v=3.6.0">
+<meta property="og:image" content="https://nosz.github.io/norbert-szpak/js_img_css/info-vorschau-08012027-teil2.jpg?v=3.6.1">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,31 +24,31 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vom Prompt zum eigenen KI-Agenten. Und andere Systeme mit Konnektoren einbinden.">
 <meta name="twitter:description" content="Teil 2 des Infoabends, Freitag 08.01.2027: KI-Agenten erstellen und als Praxisbeispiel einen Konnektor anbinden.">
-<meta name="twitter:image" content="https://nosz.github.io/norbert-szpak/js_img_css/info-vorschau-08012027-teil2.jpg?v=3.6.0">
+<meta name="twitter:image" content="https://nosz.github.io/norbert-szpak/js_img_css/info-vorschau-08012027-teil2.jpg?v=3.6.1">
 
-<link rel="stylesheet" href="js_img_css/bootstrap.min.css?v=3.6.0">
-<link rel="stylesheet" href="js_img_css/bootstrap-icons.min.css?v=3.6.0">
-<link rel="stylesheet" href="js_img_css/custom.css?v=3.6.0">
-<link rel="stylesheet" href="js_img_css/info-veranstaltung.css?v=3.6.0">
-<link rel="stylesheet" href="js_img_css/info-seite.css?v=3.6.0">
-<link rel="stylesheet" href="js_img_css/inhalte.css?v=3.6.0">
+<link rel="stylesheet" href="js_img_css/bootstrap.min.css?v=3.6.1">
+<link rel="stylesheet" href="js_img_css/bootstrap-icons.min.css?v=3.6.1">
+<link rel="stylesheet" href="js_img_css/custom.css?v=3.6.1">
+<link rel="stylesheet" href="js_img_css/info-veranstaltung.css?v=3.6.1">
+<link rel="stylesheet" href="js_img_css/info-seite.css?v=3.6.1">
+<link rel="stylesheet" href="js_img_css/inhalte.css?v=3.6.1">
 <style>
-/* 3.6.0: Aufbau wie Teil 2 vom 27.11.2026, Praxisbeispiel Konnektor */
+/* 3.6.1: Aufbau wie Teil 2 vom 27.11.2026, Praxisbeispiel Konnektor */
 .kt-praxis-karte { margin-top: 16px; }
 </style>
 <style>
-/* 3.6.0: Herzintelligenz-Symbol oben rechts (gleich wie Teil 1) */
+/* 3.6.1: Herzintelligenz-Symbol oben rechts (gleich wie Teil 1) */
 .kt-nav a.kt-nav-herz.kt-nav-herz { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; background: #fff; color: #d90429; font-size: 1.375rem; box-shadow: 0 0 0 3px rgba(255,45,77,.45); }
 .kt-nav a.kt-nav-herz.kt-nav-herz:hover { background: #ffe3ea; color: #b0102c; }
 .kt-nav a.kt-nav-herz .bi { color: inherit !important; }
 .kt-nav a.kt-nav-herz.kt-nav-herz { box-shadow: 0 0 0 3px rgba(142,68,173,.6); }
 .kt-nav a.kt-nav-herz img { display: block; width: 38px; height: 38px; border-radius: 50%; }
 @media (max-width: 400px) { .kt-bar { gap: 6px; } .kt-nav { gap: 6px; } .kt-brand .kt-brand-kurz { display: none !important; } }
-/* 3.6.0: Handy-Prüfung. Unter 360 px Teilen-Knopf im Kopf ausblenden (Teilen bleibt unten auf der Seite), Marke 44 px Tippfläche, lange Wörter in Überschriften trennen */
+/* 3.6.1: Handy-Prüfung. Unter 360 px Teilen-Knopf im Kopf ausblenden (Teilen bleibt unten auf der Seite), Marke 44 px Tippfläche, lange Wörter in Überschriften trennen */
 @media (max-width: 360px) { .kt-nav button.kt-nav-share { display: none; } .kt-nav a.kt-nav-cta .bi { display: none; } }
 .kt-brand { min-height: 44px; }
-/* 3.6.0: Logo darf nie in den Menü-Knopf ragen */
-  /* 3.6.0: Tippflächen im Kopf nie unter 44 px schrumpfen */
+/* 3.6.1: Logo darf nie in den Menü-Knopf ragen */
+  /* 3.6.1: Tippflächen im Kopf nie unter 44 px schrumpfen */
   .kt-nav button.kt-nav-share, .kt-nav a.kt-nav-herz { flex: 0 0 auto; }
   @media (max-width: 399.98px) { .kt-nav button.kt-nav-share { display: none; } }
   .kt-brand { min-width: 44px; justify-content: center; }
@@ -61,7 +61,7 @@
 <a class="kt-skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="kt-header">
   <div class="kt-wrap kt-bar">
-    <a class="kt-brand" href="info_veranstaltung_08012027.html"><img class="kt-logo" src="js_img_css/logo-herz-teilen.svg?v=3.6.0" width="44" height="44" alt=""><span class="kt-brand-lang">Herzintelligenz &amp; KI</span><span class="kt-brand-kurz">Infoabend</span></a>
+    <a class="kt-brand" href="info_veranstaltung_08012027.html"><img class="kt-logo" src="js_img_css/logo-herz-teilen.svg?v=3.6.1" width="44" height="44" alt=""><span class="kt-brand-lang">Herzintelligenz &amp; KI</span><span class="kt-brand-kurz">Infoabend</span></a>
     <nav class="kt-nav" aria-label="Hauptnavigation">
       <details class="kt-menue">
         <summary aria-label="Menü öffnen"><i class="bi bi-list" aria-hidden="true"></i><span class="kt-menue-text">Menü</span></summary>
@@ -80,7 +80,7 @@
       <a href="#zertifikate">Bescheinigungen</a>
       <button class="kt-nav-share" type="button" data-teilen aria-label="Seite teilen"><i class="bi bi-share" aria-hidden="true"></i><span>Teilen</span></button>
       <a class="kt-nav-cta" href="info_veranstaltung_08012027.html#anmeldung-bereich"><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Jetzt anmelden</span></a>
-      <a class="kt-nav-herz" href="https://nosz.github.io/herzintelligenz/" target="_blank" rel="noopener" title="Herzintelligenz entdecken" aria-label="Herzintelligenz entdecken (neues Fenster)"><img src="js_img_css/logo-energietankstelle.png?v=3.6.0" width="38" height="38" alt=""></a>
+      <a class="kt-nav-herz" href="https://nosz.github.io/energietankstelle/" target="_blank" rel="noopener" title="Energietankstelle entdecken" aria-label="Energietankstelle entdecken (neues Fenster)"><img src="js_img_css/logo-energietankstelle.png?v=3.6.1" width="38" height="38" alt=""></a>
     </nav>
   </div>
 </header>
@@ -169,7 +169,7 @@
     <p class="kt-lead">Ein Agent ist keine Zauberei. Er besteht aus einer Rolle, ein paar klaren Regeln und einer Aufgabe. Am Abend siehst du live, wie das entsteht.</p>
     <div class="kt-agenten">
       <figure>
-        <img src="js_img_css/ki-agenten.svg?v=3.6.0" width="800" height="480" loading="lazy" alt="Illustration: Fünf freundliche Roboter-Agenten (Otto, Beni, Nicoletta, Claudia und Willi, der Webseitenexperte) arbeiten für einen Menschen in der Mitte, der die Richtung vorgibt.">
+        <img src="js_img_css/ki-agenten.svg?v=3.6.1" width="800" height="480" loading="lazy" alt="Illustration: Fünf freundliche Roboter-Agenten (Otto, Beni, Nicoletta, Claudia und Willi, der Webseitenexperte) arbeiten für einen Menschen in der Mitte, der die Richtung vorgibt.">
         <figcaption>Dein Team aus KI-Agenten: Du gibst die Richtung vor, die Agenten erledigen die Arbeit. Die Namen sind nur Beispiele.</figcaption>
       </figure>
       <div>
@@ -291,7 +291,7 @@
         <h2 id="h-schulungen" class="kt-card-title">Schulungen für Unternehmen</h2>
         <p class="kt-card-text">Es werden auch Schulungen für Unternehmen angeboten. So werden Ihre Mitarbeiter fit in neuen Techniken und KI.</p>
       </div>
-      <a class="kt-btn kt-btn-ghost" href="mailto:n.szpak@web.de?subject=Anfrage%20Schulung%20f%C3%BCr%20Unternehmen"><i class="bi bi-envelope" aria-hidden="true"></i><span>Schulung anfragen</span></a>
+      <a class="kt-btn kt-btn-ghost" href="https://nosz.github.io/ki-schulungen/" target="_blank" rel="noopener"><i class="bi bi-buildings" aria-hidden="true"></i><span>Schulung anfragen</span><span class="visually-hidden"> (neues Fenster)</span></a>
     </div>
   </section>
 </div>
@@ -301,7 +301,7 @@
   <div class="kt-wrap">
     <span>&copy; 2027 Norbert Szpak</span>
     <span class="kt-footer-links"><a href="info_veranstaltung_08012027.html">Teil 1</a><a href="info_veranstaltung_08012027.html#anmeldung-bereich">Anmeldung</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
-    <span>Version <span data-app-version>3.6.0</span></span>
+    <span>Version <span data-app-version>3.6.1</span></span>
   </div>
 </footer>
 <div class="kt-sticky" id="sticky-anmelden">
@@ -309,7 +309,7 @@
   <a class="kt-btn kt-btn-anmelden" href="info_veranstaltung_08012027.html#anmeldung-bereich"><span>Jetzt anmelden</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
 </div>
 <div class="kt-toast" id="teilen-toast" role="status" aria-live="polite"></div>
-<script src="js_img_css/info-teilen-08012027.js?v=3.6.0"></script>
-<script src="js_img_css/info-seite-08012027.js?v=3.6.0"></script>
+<script src="js_img_css/info-teilen-08012027.js?v=3.6.1"></script>
+<script src="js_img_css/info-seite-08012027.js?v=3.6.1"></script>
 </body>
 </html>
