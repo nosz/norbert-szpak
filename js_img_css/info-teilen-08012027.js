@@ -8,7 +8,7 @@
   var URL_OEFFENTLICH = "https://nosz.github.io/norbert-szpak/info_veranstaltung_08012027.html";
   var DATEN = {
     title: "Einladung zum Infoabend am 08.01.2027 in Heilbronn-Horkheim",
-    text: "Alles beginnt mit Verbindung. In der Liebe und mit deiner KI. Teil 1: So findest du deinen Traumpartner und hältst deine Partnerschaft lebendig. Teil 2: KI und Konnektoren, wie du deine KI mit deinen Anwendungen verbindest. Freitag, 08.01.2027, 20.00 Uhr, 90 Minuten live im Wirtshaus zum Reiterhof, danach Netzwerk-Treffen. Alle Informationen und die Anmeldung findest du hier:",
+    text: "Durch deine Herzintelligenz deinen Partner finden. Durch deine Herzintelligenz künstliche Intelligenz verstehen. Teil 1: So findest du deinen Traumpartner und hältst deine Partnerschaft lebendig. Teil 2: KI sinnvoll nutzen und verstehen, wie KI-Agenten funktionieren. Freitag, 08.01.2027, 20.00 Uhr, 90 Minuten live im Wirtshaus zum Reiterhof, danach Netzwerk-Treffen. Alle Informationen und die Anmeldung findest du hier:",
     url: URL_OEFFENTLICH
   };
   // Text für die E-Mail (Zeilenumbrüche als CRLF, damit Outlook den Text übernimmt)
@@ -17,7 +17,7 @@
     "",
     "ich möchte dich herzlich zu einem Infoabend einladen: Freitag, 08.01.2027, 20.00 Uhr, Wirtshaus zum Reiterhof in Heilbronn-Horkheim.",
     "",
-    "Im ersten Teil geht es darum, wie du deinen Traumpartner findest und wie eine Partnerschaft auch im Alltag schön bleibt, für Singles und für Paare. Im zweiten Teil siehst du, wie du deine KI mit Konnektoren an deine Anwendungen anschließt, zum Beispiel an E-Mail, Kalender und Dateien, damit sie echte Arbeit für dich erledigt. Vorwissen brauchst du nicht. Alle Teilnehmer erhalten digitale Unterlagen, danach folgt ein Netzwerk-Treffen mit Austausch.",
+    "Im ersten Teil geht es darum, wie du deinen Traumpartner findest und wie eine Partnerschaft auch im Alltag schön bleibt, für Singles und für Paare. Im zweiten Teil verstehst du das Prinzip, wie du KI sinnvoll nutzt, wie KI-Agenten funktionieren und wie mit Konnektoren andere Systeme eingebunden werden. Vorwissen brauchst du nicht. Alle Teilnehmer erhalten digitale Unterlagen, danach folgt ein Netzwerk-Treffen mit Austausch.",
     "",
     "Alle Informationen und die Anmeldung findest du hier:",
     URL_OEFFENTLICH,
